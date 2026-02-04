@@ -1,0 +1,28 @@
+# Dependencies
+node_modules
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Build output
+.next
+out
+build
+
+# Git and IDE
+.git
+.gitignore
+.dockerignore
+*.md
+.env*
+.DS_Store
+
+# Debug and misc
+npm-debug.log*
+coverage
+.vercel
+*.tsbuildinfo

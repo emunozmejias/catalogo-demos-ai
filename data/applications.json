@@ -1,0 +1,9 @@
+[
+  {
+    "id": "e705qaayprtml8g28jd",
+    "name": "OpenAI Chatbot",
+    "appUrl": "http://10.50.1.245:3000/",
+    "repoUrl": "https://github.com/emunozmejias/NextJS-Router-OPENAI-CHATBOT-APP-esp/tree/main",
+    "docsUrl": "https://github.com/emunozmejias/NextJS-Router-OPENAI-CHATBOT-APP-esp/blob/main/ARQUITECTURA.md"
+  }
+]
